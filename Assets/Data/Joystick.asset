@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7add9a3f5e177ef45bc0349d4b82672f, type: 3}
+  m_Name: Joystick
+  m_EditorClassIdentifier: 
+  iconName: Joystick
+  iconSprite: {fileID: 21300000, guid: ec983178f84b085488fb24c07af6c1b8, type: 3}
+  iconLevel: 2
+  iconPrefabs: {fileID: 5903650561098777211, guid: 33cb45f84ad65b94d979afa2c79ee8af, type: 3}
+  nextIcon: {fileID: 11400000, guid: 24ff4a33a6ae7a44283a2b8d93ec199b, type: 2}
+  iconScore: 30

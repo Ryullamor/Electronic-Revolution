@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7add9a3f5e177ef45bc0349d4b82672f, type: 3}
+  m_Name: VR
+  m_EditorClassIdentifier: 
+  iconName: VR
+  iconSprite: {fileID: 21300000, guid: bc047a54b0ddff34db90a925f38d3911, type: 3}
+  iconLevel: 3
+  iconPrefabs: {fileID: 3270868595729486089, guid: ed2acaef7e7e73547b92a9aa45266134, type: 3}
+  nextIcon: {fileID: 11400000, guid: 0038a4581b57dc54b8cc0d858dbbcc66, type: 2}
+  iconScore: 40
